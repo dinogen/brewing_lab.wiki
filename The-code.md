@@ -14,7 +14,8 @@ Breadboard description using Fritzing design tool. See:
 https://fritzing.org/ 
 
 ino/  
-This directory contains Arduino software that receive commands from the Raspberry PI and controls the hardware.
+This directory contains Arduino software that receive commands from the Raspberry PI and controls the hardware.  
+The controller is the file com.ino. Others file are experiments and tests.
 
 python/  
 Python 3.6 code for the Raspberry PI. Two main programs are:
