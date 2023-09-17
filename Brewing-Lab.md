@@ -1,11 +1,20 @@
-# Brewing Lab
-## Brewing laboratory tools for Beer, Mead and Cider.
+# Brewing laboratory tools for Beer, Mead and Cider.
 
-### Disclaimer:  
+# Disclaimer:  
 _This is not a step-by-step description of the project._  
 _You can take inspiration by it only if you know what you are doing._  
 _You can use ALL the code and information._  
 _If you aren't an expert don't try to build this device. You do it at your own risk._  
+
+# The idea
+The basic idea of the project is to build an object that would make production of homemade mead easier.
+* A wooden box, styrofoam coated, protect the fermenter from cold.
+* A low energy terrarium heater give heat if needs.
+* Two temperature sensor check the temperature inside the box.
+* A magnetic stirrer stir one of two times per day.
+
+
+
 
 This project describes following objects:
 
