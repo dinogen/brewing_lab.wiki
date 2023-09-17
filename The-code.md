@@ -1,9 +1,9 @@
-# The Code
-
+# The software of the project
 The project runs on Aduino and needs a Raspberry PI.  
 The Arduino controls temperature sensor, starts the stirring and controls a relais for the heating.  
 The Raspberry PI give orders to Arduino via serial USB and exposes a web interface with which you can controls the temperature setting and the time of stirring. 
 
+# Code repository
 In the code repository you can find following directories:
 
 bash/  
