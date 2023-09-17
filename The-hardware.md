@@ -4,6 +4,7 @@ _You can take inspiration by it only if you know what you are doing._
 _You can use ALL the code and information._  
 _If you aren't an expert don't try to build this device. You do it at your own risk._  
 
+### List of materials:
 If you want to build a similar device, you need following hardware and electronics:
 
 * a wooden box
