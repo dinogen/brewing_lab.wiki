@@ -7,24 +7,18 @@ _You can use ALL the code and information._
 _If you aren't an expert don't try to build this device. You do it at your own risk._  
 
 # The idea
-The basic idea of the project is to build an object that would make production of homemade mead easier.
-* A wooden box, styrofoam coated, protect the fermenter from cold.
-* A low energy terrarium heater give heat if needs.
-* Two temperature sensor check the temperature inside the box.
-* A magnetic stirrer stir one of two times per day.
+I like producing homemade mead, so I assembled a device for this purpose.  
+I'm using it since 2017, producing many bottles of excellent mead.
 
-
-
-
-This project describes following objects:
-
-* a wooden box
-* a diy magnetic stirrer
-* a temperature control system
-* a web interface
+The basic idea of this project was to build an object that would make production of homemade mead easy but also reproducible.
+* A wooden box, styrofoam coated, protect the fermenter from cold, maintaining a stable temperature.
+* A low energy terrarium heater gives heat if needs.
+* Two temperature sensor checks the temperature inside the box.
+* A magnetic stirrer stirs one of two times per day.
+* Arduino manages the electronics.
+* Raspberry PI expose a web interface. 
 
 This project require wood, polystirene, some electronics, arduino, raspberry pi.  
-I'm using it since 2017, producing many bottles of excellent mead.
 
 Here few photos:  
 
